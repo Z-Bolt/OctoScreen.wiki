@@ -11,6 +11,6 @@ A: You need to install the OctoPrint-Z-Bolt-OctoScreen plugin (https://github.co
 A: At this time, the only distro that's supported is OctoPi.  It might work in other distros, but the only known working (and supported) distro is OctoPi.
 
 ### Q: Can I use multiple displays?
-A: No.  OctoScreen is intended to be used as a small tyouchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it ruins, it assumes it's the only display you have connected.
+A: No.  OctoScreen is intended to be used as a small touchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it ruins, it assumes it's the only display you have connected.
 
 
