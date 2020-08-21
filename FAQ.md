@@ -6,3 +6,11 @@ A: This is a known issue, and it's being looked into.  What's happening is that 
 
 ### Q: How do I invert the Z-axis button?
 A: You need to install the OctoPrint-Z-Bolt-OctoScreen plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-OctoScreen), and then go into OctoPrint's settings, navigate to the OctoPrint-Z-Bolt-OctoScreen plugin, and then check the invert Z-axis button.
+
+### Q: Does OctoScreen work using a distro other than OctoPi?
+A: At this time, the only distro supported is OctoPi.  It might work in other distros, but the only know working (and supported) one is OctoPi.
+
+### Q: Can I use multiple displays?
+A: No.  OctoScreen is intended to be used as a small tyouchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it ruins, it assumes it's the only display you have connected.
+
+
