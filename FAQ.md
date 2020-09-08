@@ -13,4 +13,5 @@ A: At this time, the only distro that's supported is OctoPi.  It might work in o
 ### Q: Can I use multiple displays?
 A: No.  OctoScreen is intended to be used as a small touchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it ruins, it assumes it's the only display you have connected.
 
-
+### Q: I'd like the screen to turn blank after a few minutes.  How do I do that?
+A: See the solutions posted at https://github.com/Z-Bolt/OctoScreen/issues/132 and https://github.com/Z-Bolt/OctoScreen/issues/96
