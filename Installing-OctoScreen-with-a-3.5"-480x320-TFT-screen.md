@@ -90,7 +90,7 @@ Now reboot...
 ...and SSH back in.
 
 
-And now onto installing OctoScreen...
+**Step 4.** And now onto installing OctoScreen...
 
 `$ wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.5.1/octoscreen_2.5-1_armhf.deb`
 
@@ -112,4 +112,4 @@ Now reboot your system once more:
 
 `$ sudo reboot now`
 
-Upon reboot, OctoScreen should run and should display correctly, without and screen resizing or any of the screen shifting issues that have been reported.
+Upon reboot, OctoScreen should run and should display correctly, without any screen resizing or any of the screen shifting issues that have been reported.
