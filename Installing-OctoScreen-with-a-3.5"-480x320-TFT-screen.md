@@ -14,7 +14,7 @@ _(NOTE:  Don't install any other plugins or make any additional configuration ch
 <br />
 <br />
 
-**Step 3**, After updating OctoPrint to the latest version and then rebooting, let's now install OctoScreen...
+**Step 3**, After updating OctoPrint to the latest version and then rebooting, let's now set up the display.
 Please follow the following steps:
 
 `$ sudo apt-get update`
@@ -49,7 +49,7 @@ Once SSH'd back in, continue with the following steps...
 <br />
 <br />
 
-There should be an existing hdmi_cvt line near the bottom.  Change the line to:
+There should be an existing hdmi_cvt line near the bottom of config.txt.  Change the line to:
 
 `hdmi_cvt 800 533 60 6 0 0 0`
 <br />
@@ -73,7 +73,7 @@ Now reboot... ...and SSH back in.
 
 Now reboot... ...and SSH back in.
 
-(NOTE: many of these reboots probably aren't necessary, but do them anyway, just to be safe)
+_(NOTE: many of these reboots probably aren't necessary, but do them anyway, just to be safe)_
 <br />
 <br />
 
@@ -120,6 +120,8 @@ to
 `OCTOSCREEN_RESOLUTION=800x533`
 
 Save, and then exit nano.
+<br />
+<br />
 
 Now reboot your system once more:
 
