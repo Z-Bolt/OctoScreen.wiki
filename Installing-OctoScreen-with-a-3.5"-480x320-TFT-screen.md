@@ -9,7 +9,7 @@ Here are the steps to install OctoScreen on a RaspberryPi 3B, with a 3.5" 480x32
 
 **Step 2**, Install OctoPi, log in to OctoPrint, configure an OctoPrint user, go through the OctoPrint setup wizard, and then update OctoPrint to the latest version.  At the time of this writing, that was OctoPrint 1.4.2.
 
-_NOTE:  Don't install any other plugins or make any additional configuration changes just yet - let's keep things simple... you can add plugins after OctoScreen is installed and working._
+_(NOTE:  Don't install any other plugins or make any additional configuration changes just yet - let's keep things simple... you can add plugins after OctoScreen is installed and working.)_
 <br />
 <br />
 <br />
