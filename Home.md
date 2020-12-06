@@ -2,7 +2,7 @@
 
 [The FAQ is located here.](https://github.com/Z-Bolt/OctoScreen/wiki/FAQ)
 
-[Setting Up Your Display](https://github.com/Z-Bolt/OctoScreen/wiki/Setting-Up-Your-Display)
+[Setting Up OctoScreen and Your Display](https://github.com/Z-Bolt/OctoScreen/wiki/Setting-Up-OctoScreen-and-Your-Display)
 
 <br />
 <br />
