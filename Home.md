@@ -1,6 +1,11 @@
-Welcome to the OctoScreen wiki!
+# Welcome to the OctoScreen wiki!
 
 [The FAQ is located here.](https://github.com/Z-Bolt/OctoScreen/wiki/FAQ)
+
+[Setting Up Your Display](https://github.com/Z-Bolt/OctoScreen/wiki/Setting-Up-Your-Display)
+
+<br />
+<br />
 
 [Branching Strategy](https://github.com/Z-Bolt/OctoScreen/wiki/Branching-Strategy)
 
