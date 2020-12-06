@@ -44,20 +44,4 @@ Here is a list of screens that are known to work, though searching on Amazon you
 * https://www.amazon.com/gp/product/B01CNJVG8K (This is the 3.5" 480x320 screen I bought)
 * https://www.amazon.com/gp/product/B07N38B86S
 * https://www.amazon.co.uk/dp/B01MRQTMTD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* https://www.aliexpress.com/item/33024647905.html?spm=a2g0s.9042311.0.0.27424c4dfhwZGs
