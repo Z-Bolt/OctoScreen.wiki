@@ -1,4 +1,4 @@
-# Setting Up Your Display
+# Setting Up OctoScreen and Your Display
 There are many options for displays that will work with OctoScreen and your Raspberry Pi.  If your display is not working properly, I'm not able to provide support, and you should seek out the manufacturer of your display for drivers, configuration settings, and help getting your display working.  That being said, here are some tips on getting your system up and running and working with OctoScreen.
 
 ## Supported Hardware
