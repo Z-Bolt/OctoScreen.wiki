@@ -5,10 +5,10 @@ There are many options for displays that will work with OctoScreen and your Rasp
 At this time, only the Raspberry Pi 4 and Raspberry Pi 3B are supported.  Other CPUs like the Raspberry Pi Zero and BeagleBone are not supported.  They might work, but if you encounter problems, it's up to up you to troubleshoot.
 
 ## Supported Distros
-Only use OctoScreen with the OctoPi distro.  Do not install on a system that has a GUI shell installed.  OctoScreen expects to run on a system where it is the only GUI application running.  It might be tempting to have only one Raspberry Pi and use it for all your needs, but you will most likely face issues.  Either purchase a Raspberry Pi dedicated to OctoPrint and OctoPi, or purchase an SD card dedicated to OctoPrint and OctoPi.
+Only use OctoScreen with the OctoPi distro.  Do not install OctoScreen on a system that already has a GUI shell installed.  OctoScreen expects to run on a system where it is the only GUI application running.  It might be tempting to have only one Raspberry Pi and use it for all your needs, but you will most likely face issues.  Either purchase a Raspberry Pi dedicated to OctoPrint and OctoPi, or purchase an SD card dedicated to OctoPrint and OctoPi.
 
-## Known Display - Pimoroni HyperPixel 4" TFT Display
-Chris Riley posted an excellent video on how to set up a Pimoroni HyperPixel with OctoScreen [here](https://www.youtube.com/watch?v=OJ59hXSyBoI).  In fact, if you are are running into issues configuring your display but it's not a HyperPixel, it's still worth watching as his video has lots of great advise.  This is the display that I regularly use and I recommend it.  It works, there are setup instructions that are known to work, it has a capacitive touch display so you can use your finger and don't need a stylus, and I find the 4" form factor better than the 3.5" screens.
+## Known Display - Pimoroni HyperPixel 4" Capacitive Touch Display
+Chris Riley posted an excellent video on how to set up a Pimoroni HyperPixel with OctoScreen [here](https://www.youtube.com/watch?v=OJ59hXSyBoI).  In fact, if you are are running into issues configuring your display but it's not a HyperPixel, it's still worth watching as his video has lots of great advise.  This is the display that I regularly use and I recommend it.  It works, there are setup instructions that are known to work, it has a capacitive touch display so you can use your finger and don't need a stylus, and I find the 4" 800x480 form factor better than the 3.5" 480x320 screens.
 
 ## Known Displays - 3.5" Displays Which Connect via HDMI
 
