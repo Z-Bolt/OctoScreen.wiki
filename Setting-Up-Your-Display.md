@@ -12,6 +12,29 @@ Only use OctoScreen with the OctoPi distro.  Do not install OctoScreen on a syst
 
 ## Known Displays - 3.5" Displays Which Connect via HDMI
 
+OctoScreen is based on [Golang](golang.org), usually this means that is
+dependency-less, but in this case [GTK+3](https://developer.gnome.org/gtk3/3.0/gtk.html)
+is used, this means that GTK+3 libraries are required to be installed on
+the system. Be sure that graphical environment is additionally installed.  Required packages can
+be installed using:
+
+```sh
+sudo apt-get install libgtk-3-0 xserver-xorg xinit x11-xserver-utils
+```
+Also you may need to install video drive, usually **no screens found** error indicates this. Please find manual here:
+[https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation](https://github.com/ssvb/xf86-video-fbturbo/wiki/Installation)
+
+Next, the recommended way to install OctoScreen is use the `.deb` packages
+from the [Releases](https://github.com/Z-Bolt/OctoScreen/releases) page. The packages
+are available for Debian Stretch based distributions such as Raspbian and OctoPi.
+
+For example for a Raspbian Stretch:
+```sh
+wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.5.1/octoscreen_2.5-1_armhf.deb
+sudo dpkg -i octoscreen_2.5-1_armhf.deb
+```
+
+
 ## Known Displays - 3.5" Displays Which Connect via the GPIO Pins
 There are many inexpensive 3.5" 480x320 screens available on Amazon.  For the most part, it seems they are clones of each other and use the same Waveshare LCD35 drivers.  (not confirmed, but many of the 3.5" 480x320 displays on Amazon seem to be the same)  This screen has been problematic - it's cheap and popular, but is only 480x320 and OctoScreen requires a minimum display of 548x348... there's a way to scale the screen to a higher resolution (giving the impression it's a larger display) but this can be tricky to set up and get working properly.
 
