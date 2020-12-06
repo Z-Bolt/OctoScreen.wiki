@@ -10,6 +10,8 @@ Only use OctoScreen with the OctoPi distro.  Do not install OctoScreen on a syst
 ## Known Displays - Pimoroni HyperPixel 4" Capacitive Touch Display
 [Chris Riley](https://www.youtube.com/channel/UCqRiv7rQuxge63bqJ2hVNUQ) posted an excellent video on how to set up a Pimoroni HyperPixel with OctoScreen [here](https://www.youtube.com/watch?v=OJ59hXSyBoI).  In fact, if you are are running into issues configuring your display but it's not a HyperPixel, it's still worth watching his video, as has lots of great advice.  This is the display that I regularly use and I recommend it.  It works, there are setup instructions that are known to work, it has a capacitive touch display so you can use your finger and don't need a stylus, and I find the 4" 800x480 form factor better than the 3.5" 480x320 screens.
 
+[Pimoroni HyperPixel - 4.0" high-Resolution Touchscreen for Raspberry Pi](https://amzn.to/2LdcEgu)
+
 ## Known Displays - 3.5" Displays Which Connect via HDMI
 
 OctoScreen is based on [Golang](golang.org), usually this means that is
