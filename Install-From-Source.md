@@ -1,5 +1,3 @@
-# Install from source
-
 The compilation and packaging tasks are managed by the [`Makefile`](Makefile)
 and backed on [Docker](Dockerfile). Docker is used to avoid installing any other
 dependencies since all the operations are done inside of the container.
