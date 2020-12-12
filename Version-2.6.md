@@ -90,7 +90,7 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 
 
 
-* The buttons and layouts of the standard screens (Home, Filament, Move, fan, Temperature) were reorganized to be more logically grouped and organized.
+* The buttons and layouts of the standard screens (Home, Filament, Move, Fan, and Temperature) were reorganized to be more logically grouped and organized.
 
 * The System screen now contains additional information, like the OctoPrint's version, and what the screen size is:
 
