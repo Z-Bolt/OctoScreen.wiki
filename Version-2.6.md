@@ -47,7 +47,7 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 
 ![image](https://user-images.githubusercontent.com/10328858/101994645-cabc1d00-3c78-11eb-9525-0d23c5216f7b.png)
 
-...instinctively, what does that mean to you?  And what do you expect will happen when you press the button?  Will pressing the button do something, or will the user be navigated to a different screen (AKA panel)?  With software, there usually isn't much side effect of experimenting and pressing buttons we aren't familiar with, but we're working with 3D printers here, and pressing a button can have consequences, like heating a hotend when we didn't mean to, or causing a toolhead to go crashing into the bed.
+...instinctively, what does it do?  And what do you expect will happen when you press it?  Will pressing the button do something, or will the user be navigated to a different screen (AKA panel)?  With software, there usually aren't ramifications when pressing buttons we aren't familiar with, but we're working with 3D printers here, and pressing a button can have consequences, like heating a hotend when we didn't mean to, or causing a toolhead to go crashing into the bed.
 
 Now, in version 2.6, when you see a button with a solid bar underneath it:
 
