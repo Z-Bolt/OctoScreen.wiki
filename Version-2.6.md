@@ -35,7 +35,7 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 ![image](https://user-images.githubusercontent.com/10328858/101994594-64cf9580-3c78-11eb-91d2-ecab90691028.png)
 
 
-...but when there is only one hotend is present, the "1" is not displayed:
+...but when there is only one hotend present, the "1" is not displayed:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994610-80d33700-3c78-11eb-8f30-112c3f24a086.png)
 
