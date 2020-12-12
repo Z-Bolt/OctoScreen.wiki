@@ -76,7 +76,7 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 ...it means that the button is a toggle button and doesn't have an immediate action.  For example, pressing the distance button cycles between 1mm, 10mm, 20mm, 50mm, 100mm, and then back again.
 
 
-* Yellow bars indicate user interaction is needed.  When you print:
+* Yellow bars indicate user interaction will be needed.  When you print:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994719-46b66500-3c79-11eb-940e-07244cd4b9cf.png)
 
