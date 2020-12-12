@@ -51,7 +51,7 @@ Now, in version 2.6, when you see a button with a solid bar underneath it:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994666-e6bfbe80-3c78-11eb-88e3-1995d4805644.png)
 
-...it means that pressing the button will take you a different screen:
+...it means that pressing the button will take you to a different screen:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994679-f6d79e00-3c78-11eb-9d7c-c98e4bfde96f.png)
 
