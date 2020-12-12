@@ -22,7 +22,6 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 
 # What's In the Version 2.6
 
-
 ## User Interface and User Experience Improvements
 * Changed the toolhead image to hotend.  Up close, the toolhead image is descriptive, but in normal use (say, 4 or more feet away from the screen), it looks more like a square, and when I first used OctoScreen, I didn't understand why the hotend was a square (and beside, a hotend heats up, not the toolhead) so I created SVGs to represent the hotends.
 
@@ -33,7 +32,6 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 * No circle indicating the toolhead number or hotend number when there is only one toolhead.  OctoScreen supports up to four toolheads, but the majority of printers only have a single toolhead.  When there are two or more hotends the number (a circle with a number in the middle) is present on the hotend:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994594-64cf9580-3c78-11eb-91d2-ecab90691028.png)
-
 
 ...but when there is only one hotend present, the "1" is not displayed:
 
@@ -64,11 +62,18 @@ Now, in version 2.6, when you see a button with a solid bar underneath it:
 ...you know that pressing the button will perform an action.
 
 
+
 * Dashed bars have been added.   When you see this button in the Filament screen:
+
+![image](https://user-images.githubusercontent.com/10328858/101998739-c13bb080-3c8a-11eb-87a2-22cedfd48ebd.png)
+
+...what does it mean?  If you press it, will the extruder extrude 20mm of filament?  Or does pressing the button perform another action? 
+
+In version 2.6, when you see a button which has a series of dashes underneath it:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994703-2c7c8700-3c79-11eb-96e9-dc3cdaf3bf9b.png)
 
-...what does it mean?  If you press it, will the extruder extrude 20mm of filament?  Or does pressing the button perform another action?  In version 2.6, when you see a button which has a series of dashes underneath it, it means that the button is a toggle button and doesn't have an immediate action.  For example, pressing on the distance button cycled between 1mm, 10mm, 20mm, 50mm, 100mm, and then back again.
+...it means that the button is a toggle button and doesn't have an immediate action.  For example, pressing the distance button cycles between 1mm, 10mm, 20mm, 50mm, 100mm, and then back again.
 
 
 * Yellow bars indicate user interaction is needed.  When you print:
