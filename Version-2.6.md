@@ -1,5 +1,5 @@
 # Introduction
-Announcing OctoScreen version 2.6.  Much work went into this release, and there is still much more to be done.  But first, before we discuss what's in the release, we need to discuss what's not in this release...
+Announcing OctoScreen version 2.6.  Much work went into this release, and there is still much more to be done.  But first, before we discuss what's in the release, we need to discuss what's not...
 
 
 # What's Not In This Release
@@ -40,37 +40,28 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 ![image](https://user-images.githubusercontent.com/10328858/101994610-80d33700-3c78-11eb-8f30-112c3f24a086.png)
 
 
-
 * Toolhead and hotend indexing conformity.  In the previous version, at times the user saw "tool0" through "tool3" (0-based) and at other times saw "tool1" through "tool4" (1-based).  I standardized OctoScreen so everything displayed is 1-based.
-
 
 
 * Color bars are no longer just decorative, they are now informative and indicate that the user will be taken to a different screen.  When you see a button like this:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994645-cabc1d00-3c78-11eb-9525-0d23c5216f7b.png)
 
-...instinctively, what does that mean to you?  And what do you expect will happen when you press the button?  Will pressing the button do something, or will the user be navigated to a different screen (AKA panel)?  With software, there usually isn't much side effect of experimenting and pressing buttons we don't know and don't know what they will do, but we're working with 3D printers here, and pressing a button can have consequences, like heating a hotend, or causing a toolhead to go crashing into the bed.
+...instinctively, what does that mean to you?  And what do you expect will happen when you press the button?  Will pressing the button do something, or will the user be navigated to a different screen (AKA panel)?  With software, there usually isn't much side effect of experimenting and pressing buttons we aren't familiar with, but we're working with 3D printers here, and pressing a button can have consequences, like heating a hotend when we didn't mean to, or causing a toolhead to go crashing into the bed.
 
 Now, in version 2.6, when you see a button with a solid bar underneath it:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994666-e6bfbe80-3c78-11eb-88e3-1995d4805644.png)
 
-
 ...it means that pressing the button will take you a different screen:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994679-f6d79e00-3c78-11eb-9d7c-c98e4bfde96f.png)
 
-...and not cause the toolhead to move.
-
-
-And when you see a button which doesn't have a solid bar underneath it
+...and not cause the toolhead to move, and when you see a button which doesn't have a solid bar underneath it:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994694-166ec680-3c79-11eb-940b-434d9ee75c3e.png)
 
 ...you know that touching the button will perform an action.
-
-
-
 
 
 * Dashed bars have been added.   When you see this button in the Filament screen:
@@ -93,9 +84,9 @@ And when you see a button which doesn't have a solid bar underneath it
 ![image](https://user-images.githubusercontent.com/10328858/101994735-6fd6f580-3c79-11eb-8512-317a10f5e6dd.png)
 
 
-* Reorganized the buttons and layouts of the standard screens (Home, Filament, Move, fan, Temperature)
+* The buttons and layouts of the standard screens (Home, Filament, Move, fan, Temperature) were reorganized to be more logically grouped and organized.
 
-* The System screen contains additional information, like the OctoPrint version, and what the screen size is:
+* The System screen now contains additional information, like the OctoPrint's version, and what the screen size is:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994743-7feed500-3c79-11eb-8039-5d4528ecec62.png)
 
@@ -103,18 +94,18 @@ And when you see a button which doesn't have a solid bar underneath it
 
 ## Bug Fixes
 * Changed filename clip length in the print panel from 35 to to 20 to prevent the screen from expanding and going past the screen's bounds.
-* Fixed a bug where pressing cancel during printing before the hotend and bed have warmed up caused a system crash and reboot.
+* Fixed a bug where pressing cancel during printing before the hotend and bed have warmed up, caused the system to crash and reboot.
 * Added fatal_error_window.go to display fatal startup messages.  This gives the user more direct feedback and makes it clearer what the issue is.
-* Fixed a bug when navigating between panels.  When navigating from panel to panel, pressing the back button should always take the user back to the previous panel.  There was a bug where, if the panel was a sub-panel of multiple container-panels, pressing the back button wouldn't always take the user back to the previous panel.
+
+<TODO>
+
+* Fixed a bug when navigating between panels.  When navigating from panel to panel, pressing the back button should _always_ take the user back to the previous panel.  There was a bug where, if the panel was a sub-panel of multiple container/parent panels, pressing the back button wouldn't always take the user back to the correct/previous panel.
 * The Temperature Presets panel now limits the number of presets displayed.  Having more than 10 presets caused the screen to be resized.  The Temperature Presets panel now limits the number of temperature preset button to 10.
-
-
 
 
 ## Infrastructure
 * Improved logging
 * Added logging of environment variables
-
 
 
 ## Refactoring
