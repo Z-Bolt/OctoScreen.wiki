@@ -61,7 +61,7 @@ Now, in version 2.6, when you see a button with a solid bar underneath it:
 
 ![image](https://user-images.githubusercontent.com/10328858/101994694-166ec680-3c79-11eb-940b-434d9ee75c3e.png)
 
-...you know that touching the button will perform an action.
+...you know that pressing the button will perform an action.
 
 
 * Dashed bars have been added.   When you see this button in the Filament screen:
