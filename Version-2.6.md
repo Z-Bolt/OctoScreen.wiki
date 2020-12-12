@@ -96,7 +96,7 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 
 ![image](https://user-images.githubusercontent.com/10328858/101994743-7feed500-3c79-11eb-8039-5d4528ecec62.png)
 
-* Added fatal_error_window.go to display fatal startup messages.  This gives the user more direct feedback and makes it clearer what the issue is.
+* Added fatal_error_window.go to display fatal startup messages.  This gives the user more direct feedback and makes it clear what the issue is.
 
 ![image](https://user-images.githubusercontent.com/10328858/101998899-38257900-3c8c-11eb-8acd-e868b827d62c.png)
 
