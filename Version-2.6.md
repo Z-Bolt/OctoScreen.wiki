@@ -5,7 +5,7 @@ Announcing OctoScreen version 2.6.  Much work went into this release, and there 
 # What's Not In This Release
 Much work went into version 2.6, but there is still much work and improvements to be done.  In order to get this release out, some features and improvements had to be delayed.  These include:
 
-* Custom buttons.  OctoScreen is customizable, but at the screen level.  What this means, is that you can customize how you navigate from panel to panel, but not the buttons themselves.  This feature is one of the main reasons why I started working on the OctoScreen project, and I have big plans for adding customized buttons in the future.
+* Custom buttons.  OctoScreen is customizable, but at the screen level.  What this means, is that you can customize how you navigate from panel to panel, but not the buttons themselves.  This feature is one of the main reasons why I started working on OctoScreen, and I have big plans for adding customized buttons in the future.
 
 * Enhanced file system support.  When printing, OctoScreen currently only list the files which reside on the Raspberry Pi, and doesn't list files that are on the SD card.   A future release will include the ability to browse and print files from multiple sources, including the local file system as well as the SD card.
 
