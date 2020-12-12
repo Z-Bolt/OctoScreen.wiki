@@ -32,8 +32,6 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 
 * No circle indicating the toolhead number or hotend number when there is only one toolhead.  OctoScreen supports up to four toolheads, but the majority of printers only have a single toolhead.  When there are two or more hotends the number (a circle with a number in the middle) is present on the hotend:
 
-![image](https://user-images.githubusercontent.com/10328858/101994585-4bc6e480-3c78-11eb-99e2-3346646bf8ef.png)
-
 ![image](https://user-images.githubusercontent.com/10328858/101994594-64cf9580-3c78-11eb-91d2-ecab90691028.png)
 
 
@@ -49,22 +47,25 @@ Now that version 2.6 has been released and the infrastructure is there, I now pl
 
 * Color bars are no longer just decorative, they are now informative and indicate that the user will be taken to a different screen.  When you see a button like this:
 
-<move button>
+![image](https://user-images.githubusercontent.com/10328858/101994645-cabc1d00-3c78-11eb-9525-0d23c5216f7b.png)
 
 ...instinctively, what does that mean to you?  And what do you expect will happen when you press the button?  Will pressing the button do something, or will the user be navigated to a different screen (AKA panel)?  With software, there usually isn't much side effect of experimenting and pressing buttons we don't know and don't know what they will do, but we're working with 3D printers here, and pressing a button can have consequences, like heating a hotend, or causing a toolhead to go crashing into the bed.
 
 Now, in version 2.6, when you see a button with a solid bar underneath it:
 
-<move button>
+![image](https://user-images.githubusercontent.com/10328858/101994666-e6bfbe80-3c78-11eb-88e3-1995d4805644.png)
+
 
 ...it means that pressing the button will take you a different screen:
 
-<move screen>
+![image](https://user-images.githubusercontent.com/10328858/101994679-f6d79e00-3c78-11eb-9d7c-c98e4bfde96f.png)
+
+...and not cause the toolhead to move.
 
 
 And when you see a button which doesn't have a solid bar underneath it
 
-<extrude>
+![image](https://user-images.githubusercontent.com/10328858/101994694-166ec680-3c79-11eb-940b-434d9ee75c3e.png)
 
 ...you know that touching the button will perform an action.
 
@@ -74,39 +75,29 @@ And when you see a button which doesn't have a solid bar underneath it
 
 * Dashed bars have been added.   When you see this button in the Filament screen:
 
-<distance>
+![image](https://user-images.githubusercontent.com/10328858/101994703-2c7c8700-3c79-11eb-96e9-dc3cdaf3bf9b.png)
 
 ...what does it mean?  If you press it, will the extruder extrude 20mm of filament?  Or does pressing the button perform another action?  In version 2.6, when you see a button which has a series of dashes underneath it, it means that the button is a toggle button and doesn't have an immediate action.  For example, pressing on the distance button cycled between 1mm, 10mm, 20mm, 50mm, 100mm, and then back again.
 
 
 * Yellow bars indicate user interaction is needed.  When you print:
 
-<print list>
-
+![image](https://user-images.githubusercontent.com/10328858/101994719-46b66500-3c79-11eb-940e-07244cd4b9cf.png)
 
 ...or attempt to shutdown or restart:
 
-<3 button in system>
-
+![image](https://user-images.githubusercontent.com/10328858/101994725-5d5cbc00-3c79-11eb-9659-1b48e435ccf9.png)
 
 ...the user is now presented with a confirmation dialog box:
 
-<confirmation>
-
-
+![image](https://user-images.githubusercontent.com/10328858/101994735-6fd6f580-3c79-11eb-8512-317a10f5e6dd.png)
 
 
 * Reorganized the buttons and layouts of the standard screens (Home, Filament, Move, fan, Temperature)
 
-
 * The System screen contains additional information, like the OctoPrint version, and what the screen size is:
 
-<system>
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/10328858/101994743-7feed500-3c79-11eb-8039-5d4528ecec62.png)
 
 
 
