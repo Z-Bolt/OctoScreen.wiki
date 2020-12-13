@@ -9,27 +9,29 @@ Announcing OctoScreen version 2.6.  Much work went into this release, and there 
 
 
 # What's Not In This Release
-Much work went into version 2.6, but there is still much work and improvements to be done.  In order to get this release out, some features and improvements had to be delayed.  These include:
+Much work went into version 2.6, but there is still more work and improvements to be done.  In order to get this release out, some features and improvements had to be delayed.  These include:
 
 * Custom buttons.  OctoScreen is customizable, but at the screen level.  What this means, is that you can customize how you navigate from panel to panel, but not the buttons themselves.  This feature is one of the main reasons why I started working on OctoScreen, and I have big plans for adding customized buttons in the future.
 
-* Enhanced file system support.  When printing, OctoScreen currently only list the files which reside on the Raspberry Pi, and doesn't list files that are on the SD card.   A future release will include the ability to browse and print files from multiple sources, including the local file system as well as the SD card.
+* Enhanced file system support.  When printing, OctoScreen currently list the files which reside on the Raspberry Pi, but doesn't list the files which are on the SD card.   A future release will include the ability to browse and print files from multiple sources, including the local file system as well as the SD card.
 
-* Print preview.  I haven't researched this feature yet, but I plan to look into parsing gcode files and displaying embedded images when they exist, and give the user a preview of the model that will be printed (and possibly a preview of the model while it's being being printed as well, though screen limitation may prevent this)
+* Print preview.  I haven't researched this feature yet, but I plan to look into parsing gcode files and displaying embedded images when they exist, and give the user a preview of the model that will be printed (and possibly a preview of the model while it's being being printed, though screen limitation may prevent this)
 
-* Overhaul of the button layout and rendering engine.  An issue that has plagued this project, is if the screen isn't big enough to display the graphics and the UI elements, the screen is resized and results in the screen expanding and shifting, resulting in the screen appearing to be cut off.  A fix for this issue has recently been found and documented, and hopefully this will no longer be an issue.  If users still report seeing this issue, the fix for this will require overhauling the layout and render engine.  Nearly all of the images are SVGs and can be scaled to fit the size of the screen, but this will take some effort to implement, and my hope is that the solution that's been documented will work and an overhaul won't be needed.
+* Overhaul of the button layout and rendering engine.  An issue that has plagued this project, is if the screen isn't big enough to display the graphics and the UI elements, the screen is resized and results in the screen expanding and shifting, resulting in the screen appearing to be cut off.  [A fix for this issue has recently been found and documented](https://github.com/Z-Bolt/OctoScreen/wiki/Installing-OctoScreen-with-a-3.5%22-480x320-TFT-screen), and hopefully this will no longer be an issue.  If users still report seeing this issue, the fix for this will require overhauling the layout and render engine in OctoScreen.  Nearly all of the images are SVGs and can be scaled to fit the size of the screen, but this will take some effort to implement, and my hope is that the solution that has been documented will work and an overhaul won't be needed.
 
-* Overhaul of the application's state machine.  Several users have reported problems starting OctoScreen and have reported their systems rebooting over and over.  Couple this with OctoPrint's sort-of-wonky state machine when printing (when printing, there's really two states - warming up, and printing, and when in the "warming up" phase, OctoPrint is unresponsive to commands)... and the app can seem locked up, or unresponsive at times.  OctoScreen uses a state machine (a fancy way to say that it has different states (or "modes") like "connecting" or "printing", or "idle").  I looked over the existing code which handles the state, and my first impression was that it didn't directly match OctoPrint's states, and would be better if it closely matched OctoPrint's state machine.  It's too early to tell, but I might spend some time looking into revamping OctoScreen's internal state machine.
-
-
-Now that version 2.6 has been released and the infrastructure is there, I now plan on working on these features.  OK, now onto what's in the version 2.6 release...
+* Overhaul of the application's state machine.  Several users have reported problems starting OctoScreen and have reported their systems rebooting over and over.  Couple this with OctoPrint's sort-of-wonky state machine when printing (when printing, there's really two states - warming up, and printing, and when in the "warming up" phase, OctoPrint is unresponsive to commands)... and the app can seem locked up, or unresponsive at times.  OctoScreen uses a state machine (a fancy way to say that it has different states (or "modes") like "connecting" or "printing", or "idle").  I looked over the existing code which handles the state, and my initial impression was that it didn't directly match OctoPrint's states, and would be better if it closely matched OctoPrint's state machine.  It's too early to tell, but I might spend some time looking into revamping OctoScreen's internal state machine.
 
 
+Now that version 2.6 has been released and the infrastructure is there, I now plan on working on these features.
 
-# What's In the Version 2.6
+OK, now onto what's in the version 2.6 release...
+
+
+
+# What's In Version 2.6
 
 ## User Interface and User Experience Improvements
-* Changed the toolhead image to hotend.  Up close, the toolhead image is descriptive, but in normal use (say, 4 or more feet away from the screen), it looks more like a square, and when I first used OctoScreen, I didn't understand why the hotend was a square (and beside, a hotend heats up, not the toolhead) so I created SVGs to represent the hotends.
+* Changed the toolhead image to a hotend.  Up close, the toolhead image is descriptive, but in normal use (say, 4 or more feet away from the screen), it looks more like a square, and when I first used OctoScreen, I didn't understand why the hotend was a square (and beside, a hotend heats up, not the toolhead) so I created SVGs to represent the hotends.
 
 ![image](https://user-images.githubusercontent.com/10328858/101994561-102c1a80-3c78-11eb-8452-0a715f3b7629.png)
 
