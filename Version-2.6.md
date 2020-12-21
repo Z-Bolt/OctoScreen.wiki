@@ -170,9 +170,9 @@ Note: log files aren't automatically truncated and will grow over time.  For nor
 
 
 ## Deprecated
-Several panels were deprecated:
+If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-OctoScreen) and have defined a custom panel definition, please mot that some panels panels have been deprecated and some have been renamed:
 
-The filament_multitool panel has been deprecated.  The filament panel now handles both single-hotend systems as well as multi-hotend systems.  Please replace:
+* The filament_multitool panel has been deprecated.  The filament panel now handles both single-hotend systems as well as multi-hotend systems.  Please replace:
 ```
 {
     "name": "Extrude",
@@ -189,7 +189,7 @@ The filament_multitool panel has been deprecated.  The filament panel now handle
 }
 ```
 
-The extrude_multitool panel has been deprecated.  Please replace:
+* The extrude_multitool panel has been deprecated.  Please replace:
 ```
 {
     "name": "Extrude",
@@ -206,7 +206,7 @@ The extrude_multitool panel has been deprecated.  Please replace:
 }
 ```
 
-The extruder panel has been deprecated.  Please replace
+* The extruder panel has been deprecated.  Please replace
 ```
 {
     "name": "Extruder",
@@ -223,7 +223,7 @@ The extruder panel has been deprecated.  Please replace
 }
 ```
 
-The nozzle-calibration panel has been deprecated.  Please replace:
+* The nozzle-calibration panel has been deprecated.  Please replace:
 ```
 {
     "name": "ZOffsets",
