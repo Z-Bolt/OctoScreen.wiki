@@ -170,7 +170,7 @@ Note: log files aren't automatically truncated and will grow over time.  For nor
 
 
 ## Deprecated
-If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-OctoScreen) and have defined a custom panel definition, please mot that some panels panels have been deprecated and some have been renamed:
+If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-OctoScreen) and have defined a custom menu structure, please note that some panels panels have been deprecated and some have been renamed:
 
 * The filament_multitool panel has been deprecated.  The filament panel now handles both single-hotend systems as well as multi-hotend systems.  Please replace:
 ```
