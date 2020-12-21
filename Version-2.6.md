@@ -127,3 +127,115 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 * Broke large files up into smaller, reusable components.
 * Organized files.  The ui directory now contains mostly panel files.  The uiWidgets directory was created for button classes and other UI components, and the utils directory was created for utility files.
 
+
+## Pro Tips
+* The default OctoPi username is "pi" and the default password is "raspberry".  If you haven't changed them, you should consider changing them, since keeping the default username and password is a security risk.
+
+* Add `http://` or `https://` to OCTOPRINT_HOST in /etc/octoscreen/config.  OctoScreen requires a fully qualified URI for OCTOPRINT_HOST in order to connect to OctoPrint and its REST APIs.  If using `octopi.local` for OCTOPRINT_HOST, use `http://octopi.local` instead. Run `nano /etc/octoscreen/config` and set OCTOPRINT_HOST to a fully qualified URI.
+
+* Set up logging in OctoScreen.  Logging is a great tool to discover errors and to trouble shoot issues.  To set up logging in OctoScreen, do the following:
+<br />
+1.SSH into your OctoPi server
+<br />
+2.edit the config file (typically `nano /etc/octoscreen/config`)
+<br />
+3.Look for OCTOSCREEN_LOG_FILE_PATH (add it if it's missing)
+<br />
+4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="logs/logfile.txt"
+<br />
+<br />
+
+Note: the location the log file needs to be within OctoScreen's directory (typically `~/OctoScreen`).  To set the initial file, do:
+
+```
+mkdir ~/OctoScreen/logs
+touch ~/OctoScreen/logs/logfile.txt
+```
+
+
+Also, if you don't want logging turned on, either don't define OCTOSCREEN_LOG_FILE_PATH, or set to an empty value (eg `OCTOSCREEN_LOG_FILE_PATH=`)
+
+
+<br />
+<br />
+* Set the logging level in /etc/octoscreen/config.  The logger has different levels in which it logs messages.  "debug" is the most verbose, where as "error" is the least.  The different log levels (in order of increased logging) are: error, warn, info, debug.
+<br />
+Example: `OCTOSCREEN_LOG_LEVEL=debug`
+<br />
+<br />
+
+Note: log files aren't automatically truncated and will grow over time.  For normal use, you'll probably want to set `OCTOSCREEN_LOG_FILE_PATH=` so log messages aren't added to your log file, and then set `OCTOSCREEN_LOG_FILE_PATH=logs/logfile.txt` (or whatever your log file path is) and also set `OCTOSCREEN_LOG_LEVEL=debug` when you are debugging an issue.
+<br />
+
+
+
+## Deprecated
+Several panels were deprecated:
+
+The filament_multitool panel has been deprecated.  The filament panel now handles both single-hotend systems as well as multi-hotend systems.  Please replace:
+```
+{
+    "name": "Extrude",
+    "icon": "filament",
+    "panel": "filament_multitool"
+}
+```
+...with:
+```
+{
+    "name": "Filament",
+    "icon": "filament-spool",
+    "panel": "filament"
+}
+```
+
+The extrude_multitool panel has been deprecated.  Please replace:
+```
+{
+    "name": "Extrude",
+    "icon": "filament",
+    "panel": "extrude_multitool"
+}
+```
+...with:
+```
+{
+    "name": "Filament",
+    "icon": "filament-spool",
+    "panel": "filament"
+}
+```
+
+The extruder panel has been deprecated.  Please replace
+```
+{
+    "name": "Extruder",
+    "icon": "extruder",
+    "panel": "extruder"
+}
+```
+...with:
+```
+{
+    "name": "Filament",
+    "icon": "filament-spool",
+    "panel": "filament"
+}
+```
+
+The nozzle-calibration panel has been deprecated.  Please replace:
+```
+{
+    "name": "ZOffsets",
+    "icon": "z-offset-increase",
+    "panel": "nozzle-calibration"
+}
+```
+...with:
+```
+{
+    "name": "ZOffsets",
+    "icon": "z-offset-increase",
+    "panel": "z-offset-calibration"
+}
+```
