@@ -129,19 +129,19 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 
 
 ## Pro Tips
-* The default OctoPi username is "pi" and the default password is "raspberry".  If you haven't changed them, you should consider changing them, since keeping the default username and password is a security risk.
+* The default OctoPi username is "pi" and the default password is "raspberry".  If you haven't already changed them, you should consider changing them, since keeping the default username and password is a security risk.
 
-* Add `http://` or `https://` to OCTOPRINT_HOST in /etc/octoscreen/config.  OctoScreen requires a fully qualified URI for OCTOPRINT_HOST in order to connect to OctoPrint and its REST APIs.  If using `octopi.local` for OCTOPRINT_HOST, use `http://octopi.local` instead. Run `nano /etc/octoscreen/config` and set OCTOPRINT_HOST to a fully qualified URI.
+* Add `http://` or `https://` to OCTOPRINT_HOST in /etc/octoscreen/config.  OctoScreen requires a fully qualified URI for OCTOPRINT_HOST in order to connect to OctoPrint and its REST APIs.  If using `octopi.local` for OCTOPRINT_HOST, use `"http://octopi.local"` instead of `"octopi.local"`. Run `nano /etc/octoscreen/config` and set OCTOPRINT_HOST to a fully qualified URI (like `http://octopi.local`).
 
 * Set up logging in OctoScreen.  Logging is a great tool to discover errors and to trouble shoot issues.  To set up logging in OctoScreen, do the following:
 <br />
 1.SSH into your OctoPi server
 <br />
-2.edit the config file (typically `nano /etc/octoscreen/config`)
+2.Edit the config file (typically `nano /etc/octoscreen/config`)
 <br />
-3.Look for OCTOSCREEN_LOG_FILE_PATH (add it if it's missing)
+3.Look for OCTOSCREEN_LOG_FILE_PATH (or add it if it's missing)
 <br />
-4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="logs/logfile.txt"
+4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="logs/logfile.txt"`
 <br />
 <br />
 
@@ -153,7 +153,7 @@ touch ~/OctoScreen/logs/logfile.txt
 ```
 
 
-Also, if you don't want logging turned on, either don't define OCTOSCREEN_LOG_FILE_PATH, or set to an empty value (eg `OCTOSCREEN_LOG_FILE_PATH=`)
+Also, if you don't want logging turned on, either don't define OCTOSCREEN_LOG_FILE_PATH, or set OCTOSCREEN_LOG_FILE_PATH to an empty value (eg `OCTOSCREEN_LOG_FILE_PATH=`)
 
 
 <br />
