@@ -232,7 +232,7 @@ If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-Oct
 <br  />
 
 
-* The nozzle-calibration panel has been deprecated.  Please replace:
+* The nozzle-calibration panel has been renamed.  Please replace:
 ```
 {
     "name": "ZOffsets",
