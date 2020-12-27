@@ -115,6 +115,7 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 * Fixed a bug where pressing cancel during printing before the hotend and bed have warmed up, caused the system to crash and reboot.
 * Fixed a bug when navigating between panels.  When navigating from panel to panel, pressing the back button should _always_ take the user back to the previous panel.  There was a bug where, if the panel was a sub-panel of multiple container/parent panels, pressing the back button wouldn't always take the user back to the correct/previous panel.
 * The Temperature Presets panel now limits the number of presets displayed.  Having more than 10 presets caused the screen to be resized.  The Temperature Presets panel now limits the number of temperature preset button to 10.
+* Fixed a bug where the wrong path was being passed to the API to retrieve the file list, preventing the browsing of nested folders.
 
 
 ## Infrastructure
