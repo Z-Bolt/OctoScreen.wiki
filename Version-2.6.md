@@ -188,6 +188,9 @@ If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-Oct
     "panel": "filament"
 }
 ```
+<br  />
+<br  />
+
 
 * The extrude_multitool panel has been deprecated.  Please replace:
 ```
@@ -205,6 +208,9 @@ If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-Oct
     "panel": "filament"
 }
 ```
+<br  />
+<br  />
+
 
 * The extruder panel has been deprecated.  Please replace
 ```
@@ -222,6 +228,9 @@ If you use the OctoScreen Plugin (https://github.com/Z-Bolt/OctoPrint-Z-Bolt-Oct
     "panel": "filament"
 }
 ```
+<br  />
+<br  />
+
 
 * The nozzle-calibration panel has been deprecated.  Please replace:
 ```
