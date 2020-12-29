@@ -1,9 +1,3 @@
-**Disclaimer:  OctoSceeen 2.6 hasn't been released yet.  This document is a work in progress.**
-<br />
-<br />
-<br />
-
-
 # Introduction
 Announcing OctoScreen version 2.6.  Much work went into this release, and there is still much more to be done.  But first, before we discuss what's in the release, we need to discuss what's not...
 
