@@ -42,7 +42,8 @@ There are many inexpensive 3.5" 480x320 screens available on Amazon.  For the mo
 @mattglg, @DanielP5433 were _**VERY**_ helpful in tracking down the issue and coming up with a working set of instructions.  I consolidated the instructions and posted the instructions at [Installing OctoScreen with a 3.5" 480x320 TFT screen](https://github.com/Z-Bolt/OctoScreen/wiki/Installing-OctoScreen-with-a-3.5%22-480x320-TFT-screen).  @Protean-Man also wrote up an install guide and posted his instructions at [Octoprint Setup Help](https://docs.google.com/document/d/1VqGRo5G0RhrmktN6hTTUKQ6RQ4XaNL3gvYlSf5ktHAo)
 
 Here is a list of screens that are known to work, though searching on Amazon you will find many that are similar, but under different brand names:
-* [Kuman 3.5 Inch 480x320 TFT Touch Screen at Amazon.com](https://amzn.to/3qsqxYa) (This is the 3.5" 480x320 screen I bought)
+* [Pimoroni HyperPixel - 4.0" high-Resolution Touchscreen for Raspberry Pi on Amazon.com](https://amzn.to/2LdcEgu) (This is the 4" 800x480 screen that I bought)
+* [Kuman 3.5 Inch 480x320 TFT Touch Screen at Amazon.com](https://amzn.to/3qsqxYa) (This is the 3.5" 480x320 screen that I bought)
 * [Raspberry Pi 3 B+ 3.5 inch Touch Screen with Case at Amazon.com](https://amzn.to/2L8cRkR)
 * [ELEGOO 3.5 Inch TFT LCD 480x320 Screen For Raspberry Pi at Amazon.co.uk](https://www.amazon.co.uk/dp/B01MRQTMTD)
 * [5 inch or 7 inch TFT LCD Display Capacitive Touch Screen DSI Connector 800x480 For Raspberry Pi 4 Pi 3 B+ at Aliexpress](https://www.aliexpress.com/item/33024647905.html?spm=a2g0s.9042311.0.0.27424c4dfhwZGs)
