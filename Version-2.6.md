@@ -136,15 +136,15 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 <br />
 3.Look for OCTOSCREEN_LOG_FILE_PATH (or add it if it's missing)
 <br />
-4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="logs/logfile.txt"`
+4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="/home/pi/logs/logfile.txt"`
 <br />
 <br />
 
-Note: the location the log file needs to be within OctoScreen's directory (typically `~/OctoScreen`).  To set the initial file, do:
+To create the initial log file, do the following:
 
 ```
-mkdir ~/OctoScreen/logs
-touch ~/OctoScreen/logs/logfile.txt
+mkdir /home/pi/logs
+touch /home/pi/logs/logfile.txt
 ```
 
 
