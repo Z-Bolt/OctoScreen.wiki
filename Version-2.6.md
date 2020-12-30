@@ -140,8 +140,7 @@ In version 2.6, when you see a button which has a series of dashes underneath it
 <br />
 <br />
 
-To create the initial log file, do the following:
-
+Then create the initial log file by doing the following:
 ```
 mkdir /home/pi/logs
 touch /home/pi/logs/logfile.txt
@@ -159,7 +158,10 @@ Example: `OCTOSCREEN_LOG_LEVEL=debug`
 <br />
 <br />
 
-Note: log files aren't automatically truncated and will grow over time.  For normal use, you'll probably want to set `OCTOSCREEN_LOG_FILE_PATH=` so log messages aren't added to your log file, and then set `OCTOSCREEN_LOG_FILE_PATH=logs/logfile.txt` (or whatever your log file path is) and also set `OCTOSCREEN_LOG_LEVEL=debug` when you are debugging an issue.
+Some additional tips about the log file:
+- Log files aren't automatically truncated and will grow over time.  For normal use, you'll probably want to set `OCTOSCREEN_LOG_FILE_PATH=` so log messages aren't added to your log file.
+- When you encounter an issue, turn logging on by setting `OCTOSCREEN_LOG_FILE_PATH=/home/pi/logs/logfile.txt` (or whatever your log file path is) and also set `OCTOSCREEN_LOG_LEVEL=debug`.
+- After setting the log file or changing the logging level, you will need to reboot your machine.  Run `sudo reboot now`.
 <br />
 
 
