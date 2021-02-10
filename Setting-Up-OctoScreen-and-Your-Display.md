@@ -11,6 +11,9 @@ Only use OctoScreen with the [OctoPi](https://octoprint.org/download/) distro.  
 
 [Pimoroni HyperPixel - 4.0" high-Resolution Touchscreen for Raspberry Pi on Amazon.com](https://amzn.to/2LdcEgu)
 
+**NOTE: You will need the version of HyperPixel which has capacitive touch, and will need the rectangular version, not the square version.**
+
+
 ## Known Displays - 3.5" Displays Which Connect via HDMI
 
 OctoScreen is based on [Golang](golang.org), usually this means that is
