@@ -4,6 +4,11 @@ Here are the steps to install OctoScreen on a RaspberryPi 3B, with a 3.5" 480x32
 
 **Step 1**, start with a fresh install.  Please start over and don't reuse an existing installation.  Download the latest OctoPi image (from https://octoprint.org/download/).  At the time of this writing, it was 0.17.0.  Flash OctoPi onto a SD card, and go through the OctoPrint install steps listed at https://octoprint.org/download/.
 <br />
+
+_(NOTE:  After flashing OctoPi onto an SD card, when you ssh into the Raspberry Pi, you will see this message:
+![image](https://user-images.githubusercontent.com/10328858/108611440-606bdb00-7393-11eb-9044-935b20c6e753.png)
+**DO NOT run install-desktop**.  OctoScreen runs on X11... if you install an other GUI desktop, it will conflict with OctoScreen)_
+
 <br />
 <br />
 
