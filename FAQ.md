@@ -47,7 +47,6 @@ Some additional tips about the log file:
 - Log files aren't automatically truncated and will grow over time.  For normal use, you'll probably want to set `OCTOSCREEN_LOG_FILE_PATH=` so log messages aren't added to your log file.
 - When you encounter an issue, turn logging on by setting `OCTOSCREEN_LOG_FILE_PATH=/home/pi/logs/logfile.txt` (or whatever your log file path is) and also set `OCTOSCREEN_LOG_LEVEL=debug`.
 - After setting the log file or changing the logging level, you will need to reboot your machine.  Run `sudo reboot now`.
-<br />
-
+- The log file will report many things, like warnings and general info about what is taking place (helpful for debugging and troubleshooting).  If you are experiencing an error, search your log file for the errors.  If you see something logged as a warning, it's just that - it's only a warning.
 
 
