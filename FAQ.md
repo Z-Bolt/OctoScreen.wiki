@@ -15,3 +15,39 @@ A: No.  OctoScreen is intended to be used as a small touchscreen controller for 
 
 ### Q: I'd like the screen to turn blank after a few minutes.  How do I do that?
 A: See the solutions posted at https://github.com/Z-Bolt/OctoScreen/issues/132 and https://github.com/Z-Bolt/OctoScreen/issues/96
+
+### Q: How do I enable logging?  Why would I want to turn logging on?
+A: Logging is a great tool to discover errors and to trouble shoot issues.  When you report that "it crashe and restarts", well, that's not enough to go on.  To set up logging in OctoScreen, do the following:
+<br />
+1.SSH into your OctoPi server
+<br />
+2.Edit the config file (typically `nano /etc/octoscreen/config`)
+<br />
+3.Look for OCTOSCREEN_LOG_FILE_PATH (or add it if it's missing)
+<br />
+4.Set the value to `OCTOSCREEN_LOG_FILE_PATH="/home/pi/logs/logfile.txt"`
+<br />
+<br />
+Then create the initial log file by doing the following:
+```
+mkdir /home/pi/logs
+touch /home/pi/logs/logfile.txt
+```
+
+Also, if you don't want logging turned on, either don't define OCTOSCREEN_LOG_FILE_PATH, or set OCTOSCREEN_LOG_FILE_PATH to an empty value (eg `OCTOSCREEN_LOG_FILE_PATH=`)
+<br />
+<br />
+5.Set the logging level in /etc/octoscreen/config.  The logger has different levels in which it logs messages.  "debug" is the most verbose, where as "error" is the least.  The different log levels (in order of increased logging) are: error, warn, info, debug.
+<br />
+Example: `OCTOSCREEN_LOG_LEVEL=debug`
+<br />
+<br />
+
+Some additional tips about the log file:
+- Log files aren't automatically truncated and will grow over time.  For normal use, you'll probably want to set `OCTOSCREEN_LOG_FILE_PATH=` so log messages aren't added to your log file.
+- When you encounter an issue, turn logging on by setting `OCTOSCREEN_LOG_FILE_PATH=/home/pi/logs/logfile.txt` (or whatever your log file path is) and also set `OCTOSCREEN_LOG_LEVEL=debug`.
+- After setting the log file or changing the logging level, you will need to reboot your machine.  Run `sudo reboot now`.
+<br />
+
+
+
