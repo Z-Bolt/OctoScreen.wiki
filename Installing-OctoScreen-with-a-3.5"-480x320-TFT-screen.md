@@ -56,7 +56,7 @@ Once SSH'd back in, continue with the following steps...
 
 There should be an existing hdmi_cvt line near the bottom of config.txt.  Change the line to:
 
-`hdmi_cvt 800 533 60 6 0 0 0`
+`hdmi_cvt=800 533 60 6 0 0 0`
 <br />
 <br />
 
