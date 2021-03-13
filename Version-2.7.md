@@ -73,7 +73,6 @@ I'm going to be blunt.  I don't recommend printing from an SD card.  Although fu
     * https://docs.octoprint.org/en/master/api/files.html#retrieve-files-from-specific-location
     * https://marlinfw.org/docs/gcode/M020.html
     * https://marlinfw.org/docs/gcode/M033.html (M33 isn't very well supported, and isn't supported on my Prusa i3)
-* Directories are cached in the firmware, resulting in the Refresh button in OctoScreen not properly working.  (To reproduce, with an SD card inserted in your printer, browser to the SD card in OctoScreen (files should be displayed), remove the SD card from your printer (my printer displays on its screen "SD card was removed", then back in OctoScreen click the Refresh button - and the files are still listed... this is because sending M20 to the printer returns the list of files) 
 * In addition to all that, preview thumbnails are not available.
 
 
