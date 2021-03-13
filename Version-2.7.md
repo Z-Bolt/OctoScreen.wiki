@@ -11,7 +11,7 @@ Welcome to OctoScreen version 2.7.  This release features several big improvemen
 
 
 ## What's New In Version 2.7
-* The biggest improvement in 2.7, are the various improvements to the Files panel, including:
+The biggest improvement in 2.7, are the various improvements to the Files panel, including:
 
 * Ability to not only browse OctoPrint's local files, but files on SD cards as well (however, there are some limitations to this - more on this later)
 
