@@ -81,6 +81,8 @@ I'm going to be blunt.  I don't recommend printing from an SD card.  Although fu
 * Fixed a bug which caused OctoScreen to crash if the printer wasn't on.
 * Fixed a bug pertaining to the default filament extrude length and default load length.  When set to a long length, this would sometime cause the application to crash on machines with direct drive extruders.  I fixed a few things in this area, and I set the default length to 100mm.  If you have a bowden extruder, or you want to change the length to a different value, you can customize this and set the length if you have the plug-in installed.
 * Fixed a bug with the load/unload g-code being incorrect.  For load, unload, extrude, and retract, OctoPrint's `extrude` command is now used for each of these actions.
+* @thebelne - Fixed a bug where he log level was always defaulting to `Debug`
+* @thebelne - Fixed a bug where, when a watchdog event wasn't given enough time to complete the app would crash.
 
 
 
