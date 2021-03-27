@@ -15,7 +15,7 @@ The biggest improvements in version 2.7 are the various enhancements to the File
 
 ![Select source location](https://user-images.githubusercontent.com/10328858/109435781-07bec280-79d1-11eb-8a9a-9af1d3576251.png)
 
-(note: The SD card mentioned here is the SD card reader that's on your printer's motherboard, not an external SD car reader plugged into your Raspberry Pi)
+_(note: The SD card mentioned here is the SD card reader that's on your printer's motherboard, not an external SD car reader plugged into your Raspberry Pi)_
 
   * Added alternating background color to list items in the file browser.  The alternating background color makes it easier to distinguish one row form another.
 
