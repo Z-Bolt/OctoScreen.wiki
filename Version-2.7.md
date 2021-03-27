@@ -4,8 +4,6 @@
 <br />
 
 
-
-
 # Introduction
 Welcome to OctoScreen version 2.7.  This release features several big improvements to the Files panel, fixes for a few crashing bugs, and improved logging. 
 
@@ -58,9 +56,6 @@ The biggest improvement in 2.7, are the various improvements to the Files panel,
 
 
 
-
-
-
 ## SD Card Limitations
 I'm going to be blunt.  I don't recommend printing from an SD card.  Although functional, there are many limitations, and printing from OctoPrint's file system is a much richer experience than from an SD card.  You've heard the saying before - a chain is only as strong as its weakest link.  Well, OctoScreen relies on OctoPrint, OctoPrint relies on the printer's firmware (Marlin), and file browsing isn't very well supported in the firmware of most printers.  Here is a list of issues I found while implementing browsing and printing from an SD card:
 * To retrieve a list of files, one issues an M20 command to the printer.  M20 isn't very well implemented, and there are several issues, such as...
@@ -79,10 +74,13 @@ I'm going to be blunt.  I don't recommend printing from an SD card.  Although fu
 
 ## Bug Fixes
 * Fixed a bug which caused OctoScreen to crash if the printer wasn't on.
-* Fixed a bug pertaining to the default filament extrude length and default load length.  When set to a long length, this would sometime cause the application to crash on machines with direct drive extruders.  I fixed a few things in this area, and I set the default length to 100mm.  If you have a bowden extruder, or you want to change the length to a different value, you can customize this and set the length if you have the plug-in installed.
+* Fixed a bug pertaining to the default filament extrude length and default load length.  When set to a long length, this would sometimes cause the application to crash on machines with direct drive extruders.  I fixed a few things in this area, and I set the default length to 100mm.  If you have a bowden extruder, or you want to change the length to a different value, you can customize this and set the length if you have the plug-in installed.
 * Fixed a bug with the load/unload g-code being incorrect.  For load, unload, extrude, and retract, OctoPrint's `extrude` command is now used for each of these actions.
-* @thebelne - Fixed a bug where he log level was always defaulting to `Debug`
+* @thebelne - Fixed a bug where the log level was always defaulting to `Debug`
 * @thebelne - Fixed a bug where, when a watchdog event wasn't given enough time to complete the app would crash.
+* @thebelne - Added ability to enter a space in the Network Connection panel
+* @thebelne - Fixed a bug pertaining to custom control with a confirmation not working
+* @thebelne - Fixed a bug pertaining to custom control with multiple commands not working
 
 
 
