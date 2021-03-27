@@ -34,9 +34,12 @@ are available for Debian Stretch based distributions such as Raspbian and OctoPi
 
 For example for a Raspbian Stretch:
 ```sh
-wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.5.1/octoscreen_2.5-1_armhf.deb
-sudo dpkg -i octoscreen_2.5-1_armhf.deb
+wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.7.0/octoscreen_2.7.0-1_armhf.deb
+sudo dpkg -i octoscreen_2.7.0-1_armhf.deb
 ```
+_(NOTE: This document is not kept up to date, and the build listed above might not be the latest release.  To install the latest release, see https://github.com/Z-Bolt/OctoScreen/releases)_
+<br />
+<br />
 
 
 ## Known Displays - 3.5" Displays Which Connect via the GPIO Pins
