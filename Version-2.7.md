@@ -21,9 +21,9 @@ _(note: The SD card mentioned here is the SD card reader that's on your printer'
 
 ![List items with alternating background color](https://user-images.githubusercontent.com/10328858/109435793-11e0c100-79d1-11eb-9ddc-4d2e13eb8f2b.png)
 
-  * Filenames are now truncated with the "..." at the end, instead of the middle.  Normally, when one truncates a string, the string is truncated the middle and the characters which were removed are replaced with "...".  When browsing g-code files, most of the important information is at the beginning and middle of the filename, and the least important information is at the end (like ".gcode", or the layer height and other settings if your slicer appends this information).  I changed this so the truncation happens at the end.  It's a little thing, but it adds quite a bit to the "quality of life" here.
+  * Filenames are now truncated with the "..." at the end instead of the middle.  Normally, when one truncates a string, the string is truncated the middle and the characters which were removed are replaced with "...".  When browsing g-code files, most of the important information is at the beginning and middle of the filename, and the least important information is at the end (like ".gcode", or the layer height and other settings if your slicer appends this information).  I changed this so the truncation happens at the end.  It's a little thing, but it adds quite a bit to the "quality of life" here.
 
-  * When present, a thumbnail image of the model is now displayed.  Please note that this feature requires either the Prusa Slicer Thumbnail plug-in or the Cura Slicer Thumbnail plug-in to be installed.
+  * When present, a thumbnail image of the model is now displayed.  Please note that this feature requires either the Prusa Slicer Thumbnail plug-in or the Cura Slicer Thumbnail plug-in to be installed, and only works for models in OctoPrint's local file system, and does not work for models on SD cards.
 
 ![Thumbnail preview](https://user-images.githubusercontent.com/10328858/109435803-1efdb000-79d1-11eb-9d15-fa7f2081382b.png)
 
