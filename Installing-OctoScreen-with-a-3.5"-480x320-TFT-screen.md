@@ -110,9 +110,14 @@ Now reboot... ...and SSH back in.
 
 **Step 4.** And now onto installing OctoScreen...
 
-`$ wget https://github.com/Z-Bolt/OctoScreen/releases/download/2.6.0/octoscreen_2.6.0_armhf.deb`
+`$ wget https://github.com/Z-Bolt/OctoScreen/releases/download/2.6.0/octoscreen_2.7.0_armhf.deb`
 
-`$ sudo dpkg -i octoscreen_2.6.0_armhf.deb`
+`$ sudo dpkg -i octoscreen_2.7.0_armhf.deb`
+
+_(NOTE: This document is not kept up to date, and the build listed above might not be the latest release.  To instll the lastest release, see https://github.com/Z-Bolt/OctoScreen/releases)_
+<br />
+<br />
+
 
 `$ sudo nano /etc/octoscreen/config`
 
