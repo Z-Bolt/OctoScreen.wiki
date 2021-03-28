@@ -1,9 +1,3 @@
-**Disclaimer:  This version hasn't been released yet.  This document is a work in progress.**
-<br />
-<br />
-<br />
-
-
 # Introduction
 Welcome to OctoScreen version 2.7.  This release features several big improvements to the Files panel, fixes for a few crashing bugs, and improved logging. 
 
