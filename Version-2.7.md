@@ -85,4 +85,4 @@ I'm going to be blunt.  I don't recommend printing from an SD card.  Although fu
 ## Refactoring
 * Break up the Monolith! Broke up several large files in `mcuadros/go-octoprint` (like common.go (871 lines), and printer.go (490 lines)) into smaller individual files.
 * Hard fork of the `mcuadros/go-octoprint` code into `octoprintApis` and `octoprintApis/dataModels`.  There were so many changes, it didn't make sense to keep it in the original repository.
-* Moved `logger` into it's own folder/package.  This isolated logger from other files in `utils`, and means it doesn't have any other dependencies, allowing it to be used in every package.
+* Moved `logger` into it's own folder/package.  This isolates logger from other files in `utils`, and means it doesn't have any other dependencies, allowing it to be used in every package.
