@@ -49,4 +49,4 @@ Some additional tips about the log file:
 - After setting the log file or changing the logging level, you will need to reboot your machine.  Run `sudo reboot now`.
 - The log file will report many things, like warnings and general info about what is taking place (helpful for debugging and troubleshooting).  If you are experiencing an error, search your log file for the errors.  If you see something logged as a warning, it's just that - it's only a warning.
 
-
+If you post a log file, either paste the text in the issue, or attach it as a plain text file (.TXT).  Do not post .DOC, .RTF, or .PDF files (post only plain text files please).
