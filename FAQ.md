@@ -52,4 +52,4 @@ Some additional tips about the log file:
 If you post a log file, either paste the text in the issue, or attach it as a plain text file (.TXT).  Do not post .DOC, .RTF, or .PDF files (post only plain text files please).
 
 ### Q: Is it possible to display the mouse's cursor?
-A: To display the cursor, add DISPLAY_CURSOR=true to your config file.  In order to display the cursor, you will also need to edit /lib/systemd/system/octoscreen.service and remove -nocursor.
+A: To display the cursor, add `DISPLAY_CURSOR=true` to your config file.  In order to display the cursor, you will also need to edit `/lib/systemd/system/octoscreen.service` and remove `-nocursor`.
