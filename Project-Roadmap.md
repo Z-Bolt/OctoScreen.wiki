@@ -28,3 +28,11 @@
 * Implement new plug-in
 * Implement user-defied custom buttons and revamp the screen customization
 
+
+## On The Horizon
+* Add support for OctoPrint PSU plug-in 
+* Add support for OctoPrint Enclosure plug-in 
+* Add support for OctoPrint Display layer Progress plug-in
+* Add localization/translated languages
+* Add web cam support
+ 
