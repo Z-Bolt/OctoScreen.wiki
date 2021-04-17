@@ -15,7 +15,7 @@ Q: What CPUs does OctoScreen run on?
 A: At this time, only the Raspberry Pi 4 and Raspberry Pi 3B are supported.  Other CPUs like the Raspberry Pi Zero and BeagleBone are not supported. They might work, but if you encounter problems, it's up to up you to troubleshoot and work through them.
 
 ### Q: Can I use multiple displays?
-A: No.  OctoScreen is intended to be used as a small touchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it ruins, it assumes it's the only display you have connected.
+A: No.  OctoScreen is intended to be used as a small touchscreen controller for your 3D printer, allowing you to control it.  OctoScreen uses GTK, and when it runs, it assumes it's the only display you have connected.
 
 ### Q: I'd like the screen to turn blank after a few minutes.  How do I do that?
 A: See the solutions posted at https://github.com/Z-Bolt/OctoScreen/issues/132 and https://github.com/Z-Bolt/OctoScreen/issues/96
